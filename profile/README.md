@@ -1,5 +1,5 @@
 <p>
-  <a href="https://zawndigital.com/?ref=github">
+  <a href="https://zawndigital.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/zawn-logo-horizontal-reverse.svg">
       <img alt="Zawn Digital" src="assets/zawn-logo-horizontal.svg" height="64">
@@ -25,15 +25,15 @@ We've built and run software in aviation, healthtech, medtech, ticketing, lettin
 
 Some of the products we've worked on:
 
-- [Longstraw](https://thelongstraw.com/?ref=zawn-digital)
-- [WhichTier](https://whichtier.co.uk/?ref=zawn-digital), a free checker that tells UK venues and events which Martyn's Law tier applies to them
-- [VenueDuty](https://venueduty.com/?ref=zawn-digital)
-- [Volanti](https://volanti.aero/?ref=zawn-digital)
-- [Split My Flight](https://splitmyflight.com/?ref=zawn-digital)
-- [Events.Aero](https://events.aero/?ref=zawn-digital)
+- [Longstraw](https://thelongstraw.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) lets independent shops run fair, free-to-enter draws for hot stock, so winners pay the normal price and collect in store.
+- [WhichTier](https://whichtier.co.uk/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) is a free checker that tells UK venues and events which Martyn's Law tier applies to them.
+- [VenueDuty](https://venueduty.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) helps UK venues write their Martyn's Law procedures, train staff on them and keep the records up to date.
+- [Volanti](https://volanti.aero/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) is booking, billing and operations software for flying clubs, flight schools and aircraft syndicates.
+- [Split My Flight](https://splitmyflight.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) sends cost sharing declarations to passengers, collects their signatures and gives UK private pilots one PDF to keep.
+- [Events.Aero](https://events.aero/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) helps aviation enthusiasts find airshows, fly-ins and club meets in the UK, US, Canada, Australia and New Zealand.
 
 ## Get in touch
 
-Have a look at [zawndigital.com](https://zawndigital.com/?ref=github) or email [hello@zawndigital.com](mailto:hello@zawndigital.com).
+Have a look at [zawndigital.com](https://zawndigital.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org-profile) or email [hello@zawndigital.com](mailto:hello@zawndigital.com).
 
 <sub>Zawn Digital Ltd is registered in England and Wales, company number 17631158.</sub>

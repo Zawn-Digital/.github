@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/Zawn-Digital/.github/blob/main/SECURITY.md
     about: Please don't open a public issue. Follow our security policy instead.
   - name: Talk to us about a project
-    url: https://zawndigital.com/?ref=github
+    url: https://zawndigital.com/?ref=zawn-github&utm_source=github&utm_medium=referral&utm_campaign=org
     about: For new work or general questions, get in touch through our website.
