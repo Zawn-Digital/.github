@@ -17,9 +17,15 @@ Zawn Digital is a UK software company based in Cornwall. We design, build and lo
 - **AI consultancy.** Help for teams with an AI prototype that works in a demo but stalls before it reaches real customers.
 - **Fractional technical leadership.** Senior engineering judgement a few days a month, for businesses that need it but aren't ready for a full-time hire.
 
+## Experience
+
+We've built and run software in aviation, healthtech, medtech, ticketing, lettings and rentals, and online gaming. Much of it had to cope with high traffic, so we're used to designing queueing systems and services that stay up when everyone arrives at once.
+
 ## Our work
 
 [WhichTier](https://whichtier.co.uk/?ref=zawn-digital) is our own build. It's a free checker that tells UK venues and events which Martyn's Law tier applies to them and what that means in practice.
+
+Longstraw is our next product and launches soon.
 
 [Volanti](https://volanti.aero/?ref=zawn-digital), [Split My Flight](https://splitmyflight.com/?ref=zawn-digital) and [Events.Aero](https://events.aero/?ref=zawn-digital) are sister businesses that share our leadership, so the people building your product have run products of their own.
 
