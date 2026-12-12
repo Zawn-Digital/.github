@@ -27,7 +27,7 @@ Some of the products we've worked on:
 
 - [Longstraw](https://thelongstraw.com/?ref=zawn-digital)
 - [WhichTier](https://whichtier.co.uk/?ref=zawn-digital), a free checker that tells UK venues and events which Martyn's Law tier applies to them
-- VenueDuty
+- [VenueDuty](https://venueduty.com/?ref=zawn-digital)
 - [Volanti](https://volanti.aero/?ref=zawn-digital)
 - [Split My Flight](https://splitmyflight.com/?ref=zawn-digital)
 - [Events.Aero](https://events.aero/?ref=zawn-digital)
